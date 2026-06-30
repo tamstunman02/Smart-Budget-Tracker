@@ -1,0 +1,18 @@
+[
+  {
+    "id": "1782828539417",
+    "type": "income",
+    "category": "Salary",
+    "amount": 25000,
+    "date": "2026-06-30",
+    "description": "เงินเดือน"
+  },
+  {
+    "id": "1782828578651",
+    "type": "expense",
+    "category": "Shopping",
+    "amount": 2000,
+    "date": "2026-06-30",
+    "description": ""
+  }
+]
